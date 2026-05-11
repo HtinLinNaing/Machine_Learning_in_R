@@ -22,7 +22,7 @@ This project demonstrates practical applications of machine learning algorithms 
 ### Prerequisites
 
 - R (version 3.6.0 or later recommended)
-- Required R packages (will be listed in individual scripts)
+- Required R packages (data.table, car, ggplot2)
 
 ### Installation
 
