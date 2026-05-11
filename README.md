@@ -22,7 +22,10 @@ This project demonstrates practical applications of machine learning algorithms 
 ### Prerequisites
 
 - R (version 3.6.0 or later recommended)
-- Required R packages (data.table, car, ggplot2)
+- Required R packages:
+  - data.table
+  - car
+  - ggplot2
 
 ### Installation
 
@@ -32,7 +35,13 @@ git clone https://github.com/HtinLinNaing/Machine_Learning_in_R.git
 cd Machine_Learning_in_R
 ```
 
-2. Open R or RStudio and set your working directory to the repository folder
+2. Install required packages:
+```r
+packages <- c("data.table", "car", "ggplot2")
+install.packages(packages)
+```
+
+3. Open R or RStudio and set your working directory to the repository folder
 
 ## Usage
 
@@ -48,7 +57,7 @@ Refer to individual scripts and documentation within the repository for specific
 
 ## License
 
-This project is open source and available for educational purposes.
+This project is private and intended for personal use only. Unauthorized access, modification, or distribution is prohibited.
 
 ## Author
 
@@ -56,7 +65,7 @@ HtinLinNaing
 
 ## Contributing
 
-Contributions are welcome! Feel free to submit issues or pull requests to improve this project.
+This is a private project. Contributions are not accepted at this time.
 
 ---
 
